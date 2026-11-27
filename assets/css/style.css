@@ -8496,3 +8496,8 @@ footer.clean-footer.crev .circle-blur {
 .about-author .info .item .icon {
   color: #0f0f0f !important;
 }
+
+/* sticky nao funciona dentro de overflow:hidden; clip corta igual e permite fixar */
+body.home-personal main.o-hidden {
+  overflow: clip !important;
+}
