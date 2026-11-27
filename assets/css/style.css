@@ -8501,3 +8501,31 @@ footer.clean-footer.crev .circle-blur {
 body.home-personal main.o-hidden {
   overflow: clip !important;
 }
+
+/* botao-curriculo */
+.navbar .contact-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.navbar .contact-button .butn {
+  white-space: nowrap;
+}
+@media screen and (max-width: 575px) {
+  .navbar .contact-button {
+    gap: 6px;
+  }
+  .navbar .contact-button .butn {
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 12px;
+  }
+}
+
+/* certificados-cards */
+.education .cert-card {
+  height: 100%;
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+}
